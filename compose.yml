@@ -1,0 +1,8 @@
+
+services:
+  make:
+    build: .
+    volumes:
+      - .:/cwd
+    working_dir: /cwd
+    entrypoint: make

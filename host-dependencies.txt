@@ -1,0 +1,3 @@
+winehq-stable // To run AHK.exe
+libxdo3       // For desktop automation
+libffi8       // For SoCall command
